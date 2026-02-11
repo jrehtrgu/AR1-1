@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>WebXR Color Analyzer AR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Botón para iniciar AR -->
+  <button id="enter-ar">Iniciar AR</button>
+
+  <!-- Panel de control inferior -->
+  <div id="controls">
+    <button id="capture-btn">📸 Capturar</button>
+    <button id="freeze-btn">❄️ Congelar</button>
+    <select id="region-select">
+      <option value="center">Centro 50x50</option>
+      <option value="wide">Área amplia 150x150</option>
+    </select>
+  </div>
+
+  <!-- Panel de información del color (visible siempre) -->
+  <div id="color-panel">
+    <div id="color-preview"></div>
+    <div id="color-details">
+      <div><strong>RGB:</strong> <span id="rgb-value">-</span></div>
+      <div><strong>HEX:</strong> <span id="hex-value">-</span></div>
+      <div><strong>HSL:</strong> <span id="hsl-value">-</span></div>
+      <div><strong>Luminancia:</strong> <span id="luminance-value">-</span></div>
+      <div><strong>Contraste:</strong> <span id="contrast-value">-</span></div>
+      <div><strong>Estado:</strong> <span id="state-value">-</span></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
